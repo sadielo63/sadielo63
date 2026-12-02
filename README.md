@@ -42,7 +42,7 @@ Raster Analysis · Spatial Statistics · Network Analysis · Environmental Model
 
 ---
 
-### 🎓 Education
+### Education
 
 **Oregon State University**
 - B.S. Fisheries, Wildlife & Conservation Sciences
