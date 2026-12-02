@@ -42,6 +42,15 @@ Raster Analysis · Spatial Statistics · Network Analysis · Environmental Model
 
 ---
 
+### Coursework & Technical Projects
+
+| Project | Skills & Methods | Platform |
+|---|---|---|
+| [Lab 3: R Markdown & Exploratory Analysis](https://rpubs.com/sadielockwood/1471214) | R Markdown, ggplot2, Leaflet, data visualization | R |
+| [Lab 5: ACS Data Analysis](https://rpubs.com/sadielockwood/1477116) | Census data, statistical uncertainty, choropleth mapping | R, GIS |
+
+---
+
 ### Education
 
 **Oregon State University**
